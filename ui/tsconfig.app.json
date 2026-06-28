@@ -9,7 +9,8 @@
       "@fboservices/*" :["src/app/services/*"],
       "@fboenvironments/*" :["src/environments/*"],
       "@fboutil/*" :["src/app/util/*"],
-      "@fbodirectives/*" :["src/app/directives/*"]
+      "@fbodirectives/*" :["src/app/directives/*"],
+      "@shared/*": ["../shared/dist/*"]
     }
   },
   "files": [
